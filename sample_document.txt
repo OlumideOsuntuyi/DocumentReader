@@ -1,0 +1,17 @@
+Welcome to DocumentReader!
+
+This is a sample document to help you test the DocumentReader application. DocumentReader is a powerful text-to-speech tool that can read various document formats aloud.
+
+Features:
+DocumentReader supports multiple file formats including plain text, Word documents, and PDF files. You can adjust the reading speed to match your preferred pace, and control the volume to suit your environment. The application offers multiple text-to-speech engines, each with its own characteristics.
+
+How to Use:
+Simply load a document using the file browser, select your preferred text-to-speech engine, and click the play button. You can pause, resume, or stop the reading at any time. If you only want to listen to a specific section, just highlight the text and use the "Read Selection" feature.
+
+Benefits of Text-to-Speech:
+Text-to-speech technology has many applications. It can help people with visual impairments access written content. It's also useful for multitasking - you can listen to documents while doing other activities. Many people find it helpful for learning, as listening to text can reinforce understanding and retention.
+
+Try It Out:
+Feel free to experiment with different settings. Try changing the reading speed to find your optimal pace. Switch between different TTS engines to compare voice quality. Load different types of documents to see how well the application handles various formats.
+
+Thank you for using DocumentReader. We hope it makes your reading experience more enjoyable and accessible!
